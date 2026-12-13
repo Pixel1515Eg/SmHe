@@ -1,0 +1,22 @@
+{
+  "name": "УмноЁж — развивающие игры",
+  "short_name": "УмноЁж",
+  "description": "Развивающие игры для детей 3–7 лет: логика, память, счёт, окружающий мир",
+  "start_url": "./SmHe.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fffdf8",
+  "theme_color": "#ffd56a",
+  "lang": "ru",
+  "dir": "ltr",
+  "categories": ["education", "kids", "games"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

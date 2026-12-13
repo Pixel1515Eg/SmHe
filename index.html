@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="УмноЁж — развивающие игры для детей от 3 до 7 лет.">
+<title>УмноЁж — играем, думаем, открываем!</title>
+<link rel="stylesheet" href="./SmHe.css">
+
+<!-- PWA: Манифест и цвета темы -->
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#ffd56a">
+
+<!-- PWA: Настройки для iOS (Safari) -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="УмноЁж">
+
+<!-- Иконки приложения -->
+<link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+</head>
+
+<body>
+
+<div class="topline">
+ 🌟 Маленькие открытия начинаются с игры! Для детей 3–7 лет
+</div>
+
+<header class="header">
+ <div class="wrap nav">
+  <a class="brand" href="#home">
+   <div class="brand-mark">🦔</div>
+   <div>Умно<span>Ёж</span></div>
+  </a>
+
+  <nav class="navlinks" id="navlinks">
+   <a href="#games">Игры</a>
+   <a href="#about">О платформе</a>
+   <a href="#parents">Родителям</a>
+  </nav>
+
+  <div class="nav-actions">
+ <button class="btn btn-white install-btn" id="installBtn" type="button" hidden>
+  📲 Установить
+ </button>
+ <a class="btn btn-yellow" href="#games">Выбрать игру →</a>
+ <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+</div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">🍀 Развиваемся с удовольствием</div>
+
+   <h1>Играем,<br><em>думаем</em>, открываем!</h1>
+
+   <p>
+    Добро пожаловать в мир УмноЁжа!
+    Здесь малышей ждут добрые персонажи,
+    весёлые задания и маленькие победы каждый день.
+   </p>
+
+   <div class="hero-buttons">
+    <a class="btn btn-yellow" href="#games">🎮 Смотреть игры</a>
+    <a class="btn btn-white" href="#about">Узнать о проекте</a>
+   </div>
+
+   <div class="hero-note">
+    Для детей 3–7 лет · Можно играть в своём темпе
+   </div>
+
+   <div class="trust-row">
+    <div class="trust"><b>🔊</b><span>Озвученные задания</span></div>
+    <div class="trust"><b>🧩</b><span>Понятные игровые правила</span></div>
+    <div class="trust"><b>💚</b><span>Доброжелательная атмосфера</span></div>
+   </div>
+  </div>
+
+  <div class="hero-art">
+   <div class="sun-disc"></div>
+   <div class="float f1">⭐</div>
+   <div class="float f2">🍎</div>
+   <div class="float f3">🌈</div>
+
+   <div class="mascot-card">
+    <div class="mascot">🦔</div>
+    <div class="mascot-caption">Привет! Я УмноЁж!</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="games">
+ <div class="wrap">
+  <div class="section-head">
+   <div>
+    <div class="section-kicker">Игровая страна</div>
+    <h2>Выбери своё приключение</h2>
+    <p class="section-sub">
+     Каждая игра — это маленькая история
+     и возможность узнать что-то новое.
+     Начни с бесплатных игр!
+    </p>
+   </div>
+  </div>
+
+  <div class="filterbar">
+   <button class="filter active" data-filter="all">Все игры</button>
+   <button class="filter" data-filter="free">Бесплатные</button>
+   <button class="filter" data-filter="paid">Дополнительные</button>
+   <button class="filter" data-filter="logic">Логика</button>
+   <button class="filter" data-filter="math">Математика</button>
+   <button class="filter" data-filter="world">Окружающий мир</button>
+  </div>
+
+  <div class="game-grid" id="gameGrid"></div>
+ </div>
+</section>
+
+<section class="bundle" id="about">
+ <div class="wrap">
+  <div class="bundle-box">
+   <div>
+    <div class="section-kicker">Больше игр — больше открытий</div>
+    <h2>Открой целый мир новых игр!</h2>
+
+    <p>
+     В дополнительном наборе — ещё 12 игровых приключений.
+     В этом прототипе цена и условия показаны как пример
+     будущего предложения; настоящая оплата пока не подключена.
+    </p>
+
+    <div class="hero-buttons">
+     <button class="btn btn-yellow" id="bundleBtn">Посмотреть набор</button>
+     <span class="meta" style="align-self:center">
+      Без подписки · единоразовая покупка
+     </span>
+    </div>
+   </div>
+
+   <div class="bundle-price">
+    <div><span class="old-price">199 ₽</span></div>
+    <div class="price">99 ₽</div>
+    <small>пример стартовой цены</small>
+    <div style="margin-top:12px">
+     <span class="tag paid">12 дополнительных игр</span>
+    </div>
+   </div>
+  </div>
+
+  <div class="features">
+   <div class="feature">
+    <div class="feature-icon">🎧</div>
+    <h3>Слушай и повторяй</h3>
+    <p>
+     Озвучка помогает ребёнку понимать задания
+     и играть более самостоятельно.
+    </p>
+   </div>
+
+   <div class="feature">
+    <div class="feature-icon">🌱</div>
+    <h3>Постепенное развитие</h3>
+    <p>
+     Задания можно проходить по раундам,
+     в комфортном темпе и без спешки.
+    </p>
+   </div>
+
+   <div class="feature">
+    <div class="feature-icon">🏅</div>
+    <h3>Радость маленьких побед</h3>
+    <p>
+     Похвала и понятная обратная связь
+     поддерживают интерес к обучению.
+    </p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section parents" id="parents">
+ <div class="wrap parents-grid">
+  <div>
+   <div class="section-kicker">Для взрослых</div>
+   <h2>Понятно детям.<br>Спокойно родителям.</h2>
+
+   <p class="section-sub">
+    УмноЁж задуман как дружелюбная игровая среда,
+    где ребёнок знакомится с новыми понятиями
+    через короткие задания.
+   </p>
+
+   <div class="parent-list">
+    <div class="parent-item">
+     <div class="parent-icon">🧠</div>
+     <div>
+      <b>Разные навыки</b>
+      Логика, память, внимание, счёт
+      и знакомство с окружающим миром.
+     </div>
+    </div>
+
+    <div class="parent-item">
+     <div class="parent-icon">⏱️</div>
+     <div>
+      <b>Короткие игровые раунды</b>
+      Можно делать перерывы и возвращаться к игре позже.
+     </div>
+    </div>
+
+    <div class="parent-item">
+     <div class="parent-icon">🔒</div>
+     <div>
+      <b>Покупки — только для взрослых</b>
+      В полноценной версии оплату и настройки
+      следует вынести в родительскую зону.
+     </div>
+    </div>
+   </div>
+  </div>
+
+  <div class="parent-panel">
+   <div style="display:flex;align-items:center;gap:12px">
+    <div style="font-size:36px">🦔</div>
+    <div>
+     <b>Путь маленького исследователя</b>
+     <div class="meta">Демонстрационный пример прогресса</div>
+    </div>
+   </div>
+
+   <div style="margin-top:24px">
+    <div class="progress-row">
+     <span>Изучаем цвета</span><span>4 из 6</span>
+    </div>
+    <div class="progress-line"><span></span></div>
+
+    <div class="progress-row">
+     <span>Считаем предметы</span><span>2 из 6</span>
+    </div>
+    <div class="progress-line">
+     <span style="width:34%;background:#8bcbed"></span>
+    </div>
+
+    <div class="progress-row">
+     <span>Ищем пары</span><span>5 из 6</span>
+    </div>
+    <div class="progress-line">
+     <span style="width:84%;background:#c4b2f1"></span>
+    </div>
+   </div>
+
+   <div class="skill-chips">
+    <span>🧩 Логика</span>
+    <span>🔢 Счёт</span>
+    <span>👀 Внимание</span>
+    <span>🎨 Цвета</span>
+   </div>
+
+   <p class="meta" style="margin-top:18px;line-height:1.5">
+    Это иллюстрация будущего родительского кабинета,
+    а не сохранённые данные ребёнка.
+   </p>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer class="footer">
+ <div class="wrap">
+  <div class="footer-top">
+   <div>
+    <a class="brand" href="#home">
+     <div class="brand-mark">🦔</div>
+     <div>Умно<span>Ёж</span></div>
+    </a>
+    <p>
+     Маленькие шаги к большим открытиям.
+     Развивающие игры для любознательных детей от 3 до 7 лет.
+    </p>
+   </div>
+
+   <div class="footer-links">
+    <a href="#games">Игры</a>
+    <a href="#about">О платформе</a>
+    <a href="#parents">Родителям</a>
+    <a href="mailto:hello@umnoezh.example">Связаться</a>
+   </div>
+  </div>
+
+  <div class="copyright">
+   © 2026 УмноЁж · Концепт сайта.
+   Название предварительное; юридические документы
+   и платёжная система пока не подключены.
+  </div>
+ </div>
+</footer>
+
+<!-- Окно задания -->
+
+<div class="modal" id="modal" role="dialog"
+ aria-modal="true" aria-labelledby="modalTitle">
+
+ <div class="modal-box">
+  <button class="modal-close" id="modalClose"
+   aria-label="Закрыть">×</button>
+
+  <div class="modal-heading">
+   <div class="modal-emoji" id="modalEmoji">🦔</div>
+   <div>
+    <h2 id="modalTitle">Игра</h2>
+    <p id="modalText"></p>
+   </div>
+  </div>
+
+  <div id="modalExtra"></div>
+  <div class="modal-actions" id="modalActions"></div>
+ </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="SmHeGAMES.js"></script>
+<script src="SmHeROUNDS2.js"></script>
+<script src="SmHeROUNDS.js"></script>
+<script src="SmHeTASK.js"></script>
+<script src="SmHe.js"></script>
+
+
+<!-- Регистрация Service Worker для работы офлайн -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js')
+        .then((reg) => console.log('[PWA] SW зарегистрирован:', reg.scope))
+        .catch((err) => console.warn('[PWA] Ошибка регистрации SW:', err));
+    });
+  }
+</script>
+
+<!-- Логика кнопки «📲 Установить» (Android / Chrome / Edge) -->
+<script>
+  (() => {
+    let deferredPrompt = null;
+    const installBtn = document.getElementById('installPwaBtn');
+    if (!installBtn) return;
+
+    // Браузер сообщает, что сайт готов к установке как приложение
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      installBtn.classList.remove('hidden');
+    });
+
+    // Нажатие на кнопку «Установить»
+    installBtn.addEventListener('click', async () => {
+      if (!deferredPrompt) return;
+      deferredPrompt.prompt();
+      const { outcome } = await deferredPrompt.userChoice;
+      console.log('[PWA] Выбор пользователя при установке:', outcome);
+      deferredPrompt = null;
+      installBtn.classList.add('hidden');
+    });
+
+    // Если приложение уже установлено — прячем кнопку
+    window.addEventListener('appinstalled', () => {
+      deferredPrompt = null;
+      installBtn.classList.add('hidden');
+    });
+  })();
+</script>
+
+</body>
+</html>

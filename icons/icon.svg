@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  
+  <rect width="512" height="512" rx="112" fill="#ffd56a" />
+  
+  
+  <circle cx="256" cy="225" r="165" fill="#fff4d7" opacity="0.75" />
+
+  
+  <text x="256" y="295" font-size="225" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🦔</text>
+
+  
+  <text x="256" y="442" font-size="54" font-weight="900" text-anchor="middle" fill="#614819" font-family="Nunito, Trebuchet MS, Arial, sans-serif" letter-spacing="-1">УмноЁж</text>
+</svg>

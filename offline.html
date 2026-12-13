@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Нет интернета — УмноЁж</title>
+  <link rel="stylesheet" href="./SmHe.css">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <style>
+    /* Минимальные локальные стили для центрирования офлайн-карточки */
+    body {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      flex: 1;
+      display: grid;
+      place-items: center;
+      padding: 40px 16px;
+    }
+    .offline-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 32px;
+      padding: 36px 28px;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .offline-mascot {
+      font-size: 84px;
+      line-height: 1;
+      margin-bottom: 16px;
+      display: inline-block;
+      animation: animalFloat 3s ease-in-out infinite;
+    }
+    .offline-card h1 {
+      font-size: 24px;
+      margin: 0 0 12px;
+      line-height: 1.3;
+    }
+    .offline-card p {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.55;
+      margin: 0 0 24px;
+    }
+    .offline-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topline">
+    🌟 Маленькие открытия начинаются с игры! Для детей 3–7 лет
+  </div>
+
+  <header class="header">
+    <div class="wrap nav">
+      <a class="brand" href="./SmHe.html">
+        <div class="brand-mark">🦔</div>
+        <div>Умно<span>Ёж</span></div>
+      </a>
+      <div class="nav-actions">
+        <a class="btn btn-yellow" href="./SmHe.html">На главную</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="offline-card">
+      <div class="offline-mascot">🦔</div>
+      <h1>Ой! Кажется, пропал интернет.</h1>
+      <p>
+        Но ты можешь вернуться к играм, когда связь появится —
+        или попробовать открыть сохранённую главную страницу прямо сейчас!
+      </p>
+      <div class="offline-actions">
+        <button class="btn btn-yellow" onclick="location.reload()">🔄 Попробовать снова</button>
+        <a class="btn btn-white" href="./SmHe.html">🎮 К играм</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="./SmHe.html">
+            <div class="brand-mark">🦔</div>
+            <div>Умно<span>Ёж</span></div>
+          </a>
+          <p>
+            Маленькие шаги к большим открытиям.
+            Развивающие игры для любознательных детей от 3 до 7 лет.
+          </p>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2026 УмноЁж · Офлайн-режим.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
