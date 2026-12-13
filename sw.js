@@ -1,10 +1,10 @@
 // Имя и версия кэша. При любом обновлении игр или стилей меняйте v1 -> v2, v3 и т.д.
-const CACHE = 'umnoezh-v1';
+const CACHE = 'umnoezh-v2';
 
 // Список файлов, которые сохраняются в память устройства сразу при установке PWA
 const PRECACHE_ASSETS = [
   './',
-  './SmHe.html',
+  './index.html',
   './SmHe.css',
   './SmHeGAMES.js',
   './SmHeROUNDS.js',
@@ -79,7 +79,7 @@ self.addEventListener('fetch', (event) => {
           if (cachedPage) return cachedPage;
 
           // Если в кэше её нет, пробуем отдать главную страницу или заглушку offline.html
-          const mainPage = await caches.match('./SmHe.html');
+          const mainPage = await caches.match('./index.html');
           return mainPage || caches.match('./offline.html');
         })
     );
